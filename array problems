@@ -1,0 +1,95 @@
+//1 maximum array method 1
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int size = sc.nextInt();
+        int arr[]=new int[size];
+        for(int i=0;i<size;arr[i]=sc.nextInt(),i++);
+        int firstmax=arr[0];
+        int secondmax=arr[0];
+        for(int i=1;i<size;i++){
+            if(arr[i]>firstmax){
+                firstmax=arr[i];
+            }
+        }
+        for(int i=1;i<size;i++){
+            if(arr[i]>secondmax && arr[i]<firstmax){
+                secondmax=arr[i];
+            }
+            
+        }
+        System.out.println(firstmax+" "+secondmax);
+    }
+}
+
+// 2 maximum array method 2
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int size = sc.nextInt();
+        int arr[]=new int[size];
+        for(int i=0;i<size;arr[i]=sc.nextInt(),i++);
+        int firstmax=arr[0];
+        int secondmax=Integer.MIN_VALUE;
+        for(int i=1;i<size;i++){
+            if(arr[i]>firstmax){
+                firstmax=arr[i];
+            }
+        }
+        for(int i=1;i<size;i++){
+            if(arr[i]>secondmax && arr[i]<firstmax){
+                secondmax=arr[i];
+            }
+            
+        }
+        System.out.println(firstmax+" "+secondmax);
+    }
+}
+
+// 3 maximum array method 3
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+	int size =sc.nextInt();
+	int arr[] = new int[size];
+	int firstmax=Integer.MIN_VALUE;
+	int secondmax=Integer.MIN_VALUE;
+	for(int i=0;i<size;i++){
+	    ar                  r[i]=sc.nextInt();
+	    if(arr[i]>firstmax){
+	        secondmax=firstmax;
+	        firstmax=arr[i];
+	    }
+	    else if(arr[i]>secondmax && arr[i]!=firstmax){
+	        secondmax=arr[i];
+	    }
+	}
+	System.out.println(firstmax+" "+secondmax);
+	}
+}
+
+//4 reverse order
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+	int size =sc.nextInt();
+	int arr[] = new int[size];
+	for(int i=0;i<size;i++){
+	    arr[i]=sc.nextInt();
+	}
+	for(int i=0,j=arr.length-1;i<j;i++,j--){
+	    int temp=arr[i];
+	    arr[i]=arr[j];
+	    arr[j]=temp;
+	}
+	for(int x:arr){
+	    System.out.print(x+" ");
+	}
+}
+}
