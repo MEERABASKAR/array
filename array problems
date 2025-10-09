@@ -93,3 +93,49 @@ public class Main
 	}
 }
 }
+
+// 5 remove duplicate elements in the array
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    int arr[] = {1,5,2,5,2,1,6,7,9,9};
+	    int temp[] = new int[arr.length];
+	    Arrays.sort(arr);
+	    int j = 0;
+	    for(int i = 0;i<arr.length-1;i++){
+	        if(arr[i]!=arr[i+1]){
+	            temp[j] = arr[i];
+	            j++;
+	        }
+	    }
+	    temp[j]=arr[arr.length-1];
+	        System.out.println(Arrays.toString(arr));
+	    for(int i=0;i<=j;i++){
+	        System.out.print(temp[i]+" ");
+	    }
+	}
+}
+
+//6 print the duplicate elements in the array
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		int size = 16;
+		int replace = Integer.MIN_VALUE;
+		int arr[] = {1,5,2,5,2,5,5,2,1,9,6,7,9,9,1,1};
+		for(int i=0; i<size; i++) {
+			boolean dup = false;
+			for(int j=i+1; j<size; j++) {
+				if(arr[i]==arr[j]&&arr[j]!=replace) {
+					arr[j] = replace;
+					dup = true;
+				}
+			}
+			if(dup) {
+				System.out.print(arr[i]+" ");
+			}
+		}
+	}
+}
